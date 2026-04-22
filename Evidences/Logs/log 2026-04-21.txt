@@ -1,0 +1,616 @@
+abr 21, 2026 2:00:29 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 14-0-29
+abr 21, 2026 2:00:29 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 14:0:29
+abr 21, 2026 2:00:41 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 14-0-29\Screentshot 14-0-40.jpg
+abr 21, 2026 2:00:44 P. M. com.example.Methods log
+INFORMACIÓN: The object was found using the link name
+abr 21, 2026 2:00:45 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 14-0-29\Screentshot 14-0-44.jpg
+abr 21, 2026 2:00:45 P. M. com.example.Methods log
+INFORMACIÓN: https://www.amazon.com.mx/deals?ref_=nav_cs_gb
+abr 21, 2026 2:00:45 P. M. com.example.Methods log
+INFORMACIÓN: Final URL: https://www.amazon.com.mx/deals?ref_=nav_cs_gb
+abr 21, 2026 2:00:45 P. M. com.example.Methods log
+INFORMACIÓN: It was successfully created using Java code.
+abr 21, 2026 2:00:45 P. M. com.example.Methods log
+INFORMACIÓN: The file has been successfully created and written.
+abr 21, 2026 2:00:45 P. M. com.example.Methods log
+INFORMACIÓN: D:\Demo\Evidences\Evidence 2026-04-21 14-0-29\Result.txt
+abr 21, 2026 2:00:45 P. M. com.example.Methods log
+INFORMACIÓN: Test case successfully completed with a duration of: 15334 ms
+abr 21, 2026 2:02:41 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 14-2-41
+abr 21, 2026 2:02:41 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 14:2:41
+abr 21, 2026 2:02:45 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 14-2-41\Screentshot 14-2-44.jpg
+abr 21, 2026 2:02:48 P. M. com.example.Methods log
+INFORMACIÓN: The object was found using the link name
+abr 21, 2026 2:02:48 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 14-2-41\Screentshot 14-2-48.jpg
+abr 21, 2026 2:02:48 P. M. com.example.Methods log
+INFORMACIÓN: https://www.amazon.com.mx/deals?ref_=nav_cs_gb
+abr 21, 2026 2:02:48 P. M. com.example.Methods log
+INFORMACIÓN: Final URL: https://www.amazon.com.mx/deals?ref_=nav_cs_gb
+abr 21, 2026 2:02:48 P. M. com.example.Methods log
+INFORMACIÓN: It was successfully created using Java code.
+abr 21, 2026 2:02:48 P. M. com.example.Methods log
+INFORMACIÓN: The file has been successfully created and written.
+abr 21, 2026 2:02:48 P. M. com.example.Methods log
+INFORMACIÓN: D:\Demo\Evidences\Evidence 2026-04-21 14-2-41\Result.txt
+abr 21, 2026 2:02:48 P. M. com.example.Methods log
+INFORMACIÓN: Test case successfully completed with a duration of: 7067 ms
+abr 21, 2026 2:23:05 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 14-23-5
+abr 21, 2026 2:23:05 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 2:23:05 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 14:23:5
+abr 21, 2026 2:23:10 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 14-23-5\Screentshot 14-23-9.jpg
+abr 21, 2026 2:23:13 P. M. com.example.Methods log
+INFORMACIÓN: The object was not found using the xpath, the flow its normal
+abr 21, 2026 2:23:13 P. M. com.example.Methods log
+INFORMACIÓN: Fail in the flow: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"*[name='dwfrm_profile_login_email']"}
+  (Session info: chrome=147.0.7727.102)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [8cd28517356542640d9c74d8727d74a3, findElement {using=name, value=dwfrm_profile_login_email}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\David\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:39285}, goog:processID: 17632, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:39285/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8cd28517356542640d9c74d8727d74a3
+abr 21, 2026 2:23:13 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 2:26:01 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 14-26-0
+abr 21, 2026 2:26:01 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 2:26:01 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 14:26:1
+abr 21, 2026 2:26:07 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 14-26-0\Screentshot 14-26-6.jpg
+abr 21, 2026 2:26:10 P. M. com.example.Methods log
+INFORMACIÓN: The object was not found using the xpath, the flow its normal
+abr 21, 2026 2:26:10 P. M. com.example.Methods log
+INFORMACIÓN: Fail in the flow: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"*[name='dwfrm_profile_login_email']"}
+  (Session info: chrome=147.0.7727.102)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [138f354215f5b44f1bc9dba6ec1ea6e0, findElement {value=dwfrm_profile_login_email, using=name}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\David\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:4653}, goog:processID: 15520, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:4653/devtool..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 138f354215f5b44f1bc9dba6ec1ea6e0
+abr 21, 2026 2:26:10 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 2:30:12 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 14-30-12
+abr 21, 2026 2:30:12 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 2:30:12 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 14:30:12
+abr 21, 2026 2:30:19 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 14-30-12\Screentshot 14-30-18.jpg
+abr 21, 2026 2:30:22 P. M. com.example.Methods log
+INFORMACIÓN: The object was found
+abr 21, 2026 2:30:22 P. M. com.example.Methods log
+INFORMACIÓN: The object was not found
+abr 21, 2026 2:30:23 P. M. com.example.Methods log
+INFORMACIÓN: Fail in the flow: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"*[name='dwfrm_profile_login_email']"}
+  (Session info: chrome=147.0.7727.102)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [728beec65c6f3aded32558dc2acf57c8, findElement {value=dwfrm_profile_login_email, using=name}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\David\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:1433}, goog:processID: 26392, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:1433/devtool..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 728beec65c6f3aded32558dc2acf57c8
+abr 21, 2026 2:30:23 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 2:31:11 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 14-31-11
+abr 21, 2026 2:31:11 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 2:31:11 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 14:31:11
+abr 21, 2026 2:31:17 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 14-31-11\Screentshot 14-31-17.jpg
+abr 21, 2026 2:31:21 P. M. com.example.Methods log
+INFORMACIÓN: The object was found
+abr 21, 2026 2:31:21 P. M. com.example.Methods log
+INFORMACIÓN: The object was not found
+abr 21, 2026 2:31:21 P. M. com.example.Methods log
+INFORMACIÓN: Fail in the flow: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"*[name='dwfrm_profile_login_email']"}
+  (Session info: chrome=147.0.7727.102)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [62b28a314a3d78d8e099704590f9c4b0, findElement {using=name, value=dwfrm_profile_login_email}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\David\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:11389}, goog:processID: 2824, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:11389/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 62b28a314a3d78d8e099704590f9c4b0
+abr 21, 2026 2:31:21 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 3:37:26 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 15-37-26
+abr 21, 2026 3:37:26 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 3:37:26 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 15:37:26
+abr 21, 2026 3:37:35 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 15-37-26\Screentshot 15-37-34.jpg
+abr 21, 2026 3:37:38 P. M. com.example.Methods log
+INFORMACIÓN: The object was not found
+abr 21, 2026 3:37:38 P. M. com.example.Methods log
+INFORMACIÓN: Fail in the flow: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"*[name='dwfrm_profile_login_email']"}
+  (Session info: chrome=147.0.7727.102)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e5805bd6d5d6620d3b336cde24c66b26, findElement {using=name, value=dwfrm_profile_login_email}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.102, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\David\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:29349}, goog:processID: 18292, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:29349/devtoo..., se:cdpVersion: 147.0.7727.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e5805bd6d5d6620d3b336cde24c66b26
+abr 21, 2026 3:37:38 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 3:40:17 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 15-40-17
+abr 21, 2026 3:40:17 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 3:40:17 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 15:40:17
+abr 21, 2026 3:40:24 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 15-40-17\Screentshot 15-40-23.jpg
+abr 21, 2026 3:40:27 P. M. com.example.Methods log
+INFORMACIÓN: The object was not found
+abr 21, 2026 3:40:27 P. M. com.example.Methods log
+INFORMACIÓN: It was successfully created using Java code.
+abr 21, 2026 3:40:27 P. M. com.example.Methods log
+INFORMACIÓN: The file has been successfully created and written.
+abr 21, 2026 3:40:27 P. M. com.example.Methods log
+INFORMACIÓN: D:\Demo\Evidences\Evidence 2026-04-21 15-40-17\Result.txt
+abr 21, 2026 3:40:27 P. M. com.example.Methods log
+INFORMACIÓN: Test case successfully completed with a duration of: 10145 ms
+abr 21, 2026 3:40:27 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 3:43:52 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 15-43-52
+abr 21, 2026 3:43:52 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 3:43:52 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 15:43:52
+abr 21, 2026 3:44:00 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 15-43-52\Screentshot 15-43-59.jpg
+abr 21, 2026 3:44:03 P. M. com.example.Methods log
+INFORMACIÓN: The object was not found
+abr 21, 2026 3:44:03 P. M. com.example.Methods log
+INFORMACIÓN: It was successfully created using Java code.
+abr 21, 2026 3:44:03 P. M. com.example.Methods log
+INFORMACIÓN: The file has been successfully created and written.
+abr 21, 2026 3:44:03 P. M. com.example.Methods log
+INFORMACIÓN: D:\Demo\Evidences\Evidence 2026-04-21 15-43-52\Result.txt
+abr 21, 2026 3:44:03 P. M. com.example.Methods log
+INFORMACIÓN: Test case successfully completed with a duration of: 10658 ms
+abr 21, 2026 3:44:03 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 3:44:22 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 15-44-22
+abr 21, 2026 3:44:22 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 3:44:22 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 15:44:22
+abr 21, 2026 3:44:33 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 15-44-22\Screentshot 15-44-33.jpg
+abr 21, 2026 3:44:37 P. M. com.example.Methods log
+INFORMACIÓN: The object was not found
+abr 21, 2026 3:44:37 P. M. com.example.Methods log
+INFORMACIÓN: It was successfully created using Java code.
+abr 21, 2026 3:44:37 P. M. com.example.Methods log
+INFORMACIÓN: The file has been successfully created and written.
+abr 21, 2026 3:44:37 P. M. com.example.Methods log
+INFORMACIÓN: D:\Demo\Evidences\Evidence 2026-04-21 15-44-22\Result.txt
+abr 21, 2026 3:44:37 P. M. com.example.Methods log
+INFORMACIÓN: Test case successfully completed with a duration of: 14158 ms
+abr 21, 2026 3:44:37 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 3:45:34 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 15-45-34
+abr 21, 2026 3:45:35 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 3:45:35 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 15:45:35
+abr 21, 2026 3:45:50 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 15-45-34\Screentshot 15-45-48.jpg
+abr 21, 2026 3:45:53 P. M. com.example.Methods log
+INFORMACIÓN: The object was found
+abr 21, 2026 3:46:06 P. M. com.example.Methods log
+INFORMACIÓN: The object was not found
+abr 21, 2026 3:46:06 P. M. com.example.Methods log
+INFORMACIÓN: It was successfully created using Java code.
+abr 21, 2026 3:46:06 P. M. com.example.Methods log
+INFORMACIÓN: The file has been successfully created and written.
+abr 21, 2026 3:46:06 P. M. com.example.Methods log
+INFORMACIÓN: D:\Demo\Evidences\Evidence 2026-04-21 15-45-34\Result.txt
+abr 21, 2026 3:46:06 P. M. com.example.Methods log
+INFORMACIÓN: Test case successfully completed with a duration of: 31077 ms
+abr 21, 2026 3:46:06 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 3:46:12 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 15-46-12
+abr 21, 2026 3:46:12 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 3:46:12 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 15:46:12
+abr 21, 2026 3:46:22 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 15-46-12\Screentshot 15-46-20.jpg
+abr 21, 2026 3:46:25 P. M. com.example.Methods log
+INFORMACIÓN: The object was found
+abr 21, 2026 3:46:32 P. M. com.example.Methods log
+INFORMACIÓN: The object was found using the short name
+abr 21, 2026 3:46:35 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 15-46-12\Screentshot 15-46-34.jpg
+abr 21, 2026 3:46:35 P. M. com.example.Methods log
+INFORMACIÓN: The object was found using the short name
+abr 21, 2026 3:46:36 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 15-46-12\Screentshot 15-46-36.jpg
+abr 21, 2026 3:46:36 P. M. com.example.Methods log
+INFORMACIÓN: The object was not found
+abr 21, 2026 3:46:36 P. M. com.example.Methods log
+INFORMACIÓN: It was successfully created using Java code.
+abr 21, 2026 3:46:36 P. M. com.example.Methods log
+INFORMACIÓN: The file has been successfully created and written.
+abr 21, 2026 3:46:36 P. M. com.example.Methods log
+INFORMACIÓN: D:\Demo\Evidences\Evidence 2026-04-21 15-46-12\Result.txt
+abr 21, 2026 3:46:36 P. M. com.example.Methods log
+INFORMACIÓN: Test case successfully completed with a duration of: 23953 ms
+abr 21, 2026 3:46:36 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 3:46:52 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 15-46-52
+abr 21, 2026 3:46:52 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 3:46:52 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 15:46:52
+abr 21, 2026 3:46:58 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 15-46-52\Screentshot 15-46-57.jpg
+abr 21, 2026 3:47:01 P. M. com.example.Methods log
+INFORMACIÓN: The object was found
+abr 21, 2026 3:47:07 P. M. com.example.Methods log
+INFORMACIÓN: The object was found using the short name
+abr 21, 2026 3:47:09 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 15-46-52\Screentshot 15-47-9.jpg
+abr 21, 2026 3:47:09 P. M. com.example.Methods log
+INFORMACIÓN: The object was found using the short name
+abr 21, 2026 3:47:11 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 15-46-52\Screentshot 15-47-11.jpg
+abr 21, 2026 3:47:11 P. M. com.example.Methods log
+INFORMACIÓN: The object was not found
+abr 21, 2026 3:47:11 P. M. com.example.Methods log
+INFORMACIÓN: It was successfully created using Java code.
+abr 21, 2026 3:47:11 P. M. com.example.Methods log
+INFORMACIÓN: The file has been successfully created and written.
+abr 21, 2026 3:47:11 P. M. com.example.Methods log
+INFORMACIÓN: D:\Demo\Evidences\Evidence 2026-04-21 15-46-52\Result.txt
+abr 21, 2026 3:47:11 P. M. com.example.Methods log
+INFORMACIÓN: Test case successfully completed with a duration of: 19166 ms
+abr 21, 2026 3:47:11 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 3:47:50 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 15-47-50
+abr 21, 2026 3:47:50 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 3:47:50 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 15:47:50
+abr 21, 2026 3:47:56 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 15-47-50\Screentshot 15-47-55.jpg
+abr 21, 2026 3:47:59 P. M. com.example.Methods log
+INFORMACIÓN: The object was found
+abr 21, 2026 3:48:06 P. M. com.example.Methods log
+INFORMACIÓN: The object was found using the short name
+abr 21, 2026 3:48:09 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 15-47-50\Screentshot 15-48-8.jpg
+abr 21, 2026 3:48:09 P. M. com.example.Methods log
+INFORMACIÓN: The object was found using the short name
+abr 21, 2026 3:48:19 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 15-47-50\Screentshot 15-48-19.jpg
+abr 21, 2026 3:48:19 P. M. com.example.Methods log
+INFORMACIÓN: The object was not found
+abr 21, 2026 3:48:19 P. M. com.example.Methods log
+INFORMACIÓN: It was successfully created using Java code.
+abr 21, 2026 3:48:19 P. M. com.example.Methods log
+INFORMACIÓN: The file has been successfully created and written.
+abr 21, 2026 3:48:19 P. M. com.example.Methods log
+INFORMACIÓN: D:\Demo\Evidences\Evidence 2026-04-21 15-47-50\Result.txt
+abr 21, 2026 3:48:19 P. M. com.example.Methods log
+INFORMACIÓN: Test case successfully completed with a duration of: 29049 ms
+abr 21, 2026 3:48:19 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 3:49:01 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 15-49-1
+abr 21, 2026 3:49:01 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 3:49:01 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 15:49:1
+abr 21, 2026 3:49:09 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 15-49-1\Screentshot 15-49-8.jpg
+abr 21, 2026 3:49:12 P. M. com.example.Methods log
+INFORMACIÓN: The object was found
+abr 21, 2026 3:49:29 P. M. com.example.Methods log
+INFORMACIÓN: The object was found using the short name
+abr 21, 2026 3:49:31 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 15-49-1\Screentshot 15-49-31.jpg
+abr 21, 2026 3:49:31 P. M. com.example.Methods log
+INFORMACIÓN: The object was found using the short name
+abr 21, 2026 3:49:32 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 15-49-1\Screentshot 15-49-31.jpg
+abr 21, 2026 3:49:32 P. M. com.example.Methods log
+INFORMACIÓN: The object was not found
+abr 21, 2026 3:49:32 P. M. com.example.Methods log
+INFORMACIÓN: It was successfully created using Java code.
+abr 21, 2026 3:49:32 P. M. com.example.Methods log
+INFORMACIÓN: The file has been successfully created and written.
+abr 21, 2026 3:49:32 P. M. com.example.Methods log
+INFORMACIÓN: D:\Demo\Evidences\Evidence 2026-04-21 15-49-1\Result.txt
+abr 21, 2026 3:49:32 P. M. com.example.Methods log
+INFORMACIÓN: Test case successfully completed with a duration of: 30279 ms
+abr 21, 2026 3:49:32 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 4:14:13 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 16-14-13
+abr 21, 2026 4:14:13 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 4:14:13 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 16:14:13
+abr 21, 2026 4:14:21 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 16-14-13\Screentshot 16-14-20.jpg
+abr 21, 2026 4:14:24 P. M. com.example.Methods log
+INFORMACIÓN: The object was found
+abr 21, 2026 4:14:30 P. M. com.example.Methods log
+INFORMACIÓN: The object was not found
+abr 21, 2026 4:14:30 P. M. com.example.Methods log
+INFORMACIÓN: It was successfully created using Java code.
+abr 21, 2026 4:14:30 P. M. com.example.Methods log
+INFORMACIÓN: The file has been successfully created and written.
+abr 21, 2026 4:14:30 P. M. com.example.Methods log
+INFORMACIÓN: D:\Demo\Evidences\Evidence 2026-04-21 16-14-13\Result.txt
+abr 21, 2026 4:14:30 P. M. com.example.Methods log
+INFORMACIÓN: Test case successfully completed with a duration of: 17359 ms
+abr 21, 2026 4:14:30 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 4:26:21 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 16-26-21
+abr 21, 2026 4:26:21 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 4:26:21 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 16:26:21
+abr 21, 2026 4:26:26 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 16-26-21\Screentshot 16-26-25.jpg
+abr 21, 2026 4:27:16 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 16-27-16
+abr 21, 2026 4:27:16 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 4:27:16 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 16:27:16
+abr 21, 2026 4:27:19 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 16-27-16\Screentshot 16-27-18.jpg
+abr 21, 2026 4:39:48 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 16-39-48
+abr 21, 2026 4:39:48 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 4:39:48 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 16:39:48
+abr 21, 2026 4:39:54 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 16-39-48\Screentshot 16-39-53.jpg
+abr 21, 2026 4:45:38 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 16-45-38
+abr 21, 2026 4:45:38 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 4:45:38 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 16:45:38
+abr 21, 2026 4:45:43 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 16-45-38\Screentshot 16-45-42.jpg
+abr 21, 2026 4:45:46 P. M. com.example.Methods log
+INFORMACIÓN: The object was not found
+abr 21, 2026 4:45:46 P. M. com.example.Methods log
+INFORMACIÓN: It was successfully created using Java code.
+abr 21, 2026 4:45:46 P. M. com.example.Methods log
+INFORMACIÓN: The file has been successfully created and written.
+abr 21, 2026 4:45:46 P. M. com.example.Methods log
+INFORMACIÓN: D:\Demo\Evidences\Evidence 2026-04-21 16-45-38\Result.txt
+abr 21, 2026 4:45:46 P. M. com.example.Methods log
+INFORMACIÓN: Test case successfully completed with a duration of: 7700 ms
+abr 21, 2026 4:45:46 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 4:49:55 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 16-49-54
+abr 21, 2026 4:49:55 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 4:49:55 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 16:49:55
+abr 21, 2026 4:50:15 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 16-49-54\Screentshot 16-50-14.jpg
+abr 21, 2026 4:50:18 P. M. com.example.Methods log
+INFORMACIÓN: The object was not found
+abr 21, 2026 4:50:18 P. M. com.example.Methods log
+INFORMACIÓN: It was successfully created using Java code.
+abr 21, 2026 4:50:18 P. M. com.example.Methods log
+INFORMACIÓN: The file has been successfully created and written.
+abr 21, 2026 4:50:18 P. M. com.example.Methods log
+INFORMACIÓN: D:\Demo\Evidences\Evidence 2026-04-21 16-49-54\Result.txt
+abr 21, 2026 4:50:18 P. M. com.example.Methods log
+INFORMACIÓN: Test case successfully completed with a duration of: 23446 ms
+abr 21, 2026 4:50:18 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 4:50:25 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 16-50-25
+abr 21, 2026 4:50:25 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 4:50:25 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 16:50:25
+abr 21, 2026 4:50:45 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 16-50-25\Screentshot 16-50-44.jpg
+abr 21, 2026 4:50:48 P. M. com.example.Methods log
+INFORMACIÓN: The object was not found
+abr 21, 2026 4:50:48 P. M. com.example.Methods log
+INFORMACIÓN: It was successfully created using Java code.
+abr 21, 2026 4:50:48 P. M. com.example.Methods log
+INFORMACIÓN: The file has been successfully created and written.
+abr 21, 2026 4:50:48 P. M. com.example.Methods log
+INFORMACIÓN: D:\Demo\Evidences\Evidence 2026-04-21 16-50-25\Result.txt
+abr 21, 2026 4:50:48 P. M. com.example.Methods log
+INFORMACIÓN: Test case successfully completed with a duration of: 22332 ms
+abr 21, 2026 4:50:48 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 4:52:13 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 16-52-13
+abr 21, 2026 4:52:13 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 4:52:13 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 16:52:13
+abr 21, 2026 4:52:27 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 16-52-13\Screentshot 16-52-26.jpg
+abr 21, 2026 4:52:30 P. M. com.example.Methods log
+INFORMACIÓN: The object was found
+abr 21, 2026 4:52:48 P. M. com.example.Methods log
+INFORMACIÓN: The object was found using the short name
+abr 21, 2026 4:52:50 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 16-52-13\Screentshot 16-52-50.jpg
+abr 21, 2026 4:52:50 P. M. com.example.Methods log
+INFORMACIÓN: The object was found using the short name
+abr 21, 2026 4:52:51 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 16-52-13\Screentshot 16-52-51.jpg
+abr 21, 2026 4:52:51 P. M. com.example.Methods log
+INFORMACIÓN: The object was not found
+abr 21, 2026 4:52:51 P. M. com.example.Methods log
+INFORMACIÓN: It was successfully created using Java code.
+abr 21, 2026 4:52:51 P. M. com.example.Methods log
+INFORMACIÓN: The file has been successfully created and written.
+abr 21, 2026 4:52:51 P. M. com.example.Methods log
+INFORMACIÓN: D:\Demo\Evidences\Evidence 2026-04-21 16-52-13\Result.txt
+abr 21, 2026 4:52:51 P. M. com.example.Methods log
+INFORMACIÓN: Test case successfully completed with a duration of: 38213 ms
+abr 21, 2026 4:52:51 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 5:03:58 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 17-3-58
+abr 21, 2026 5:03:58 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 5:03:58 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 17:3:58
+abr 21, 2026 5:04:09 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 17-3-58\Screentshot 17-4-8.jpg
+abr 21, 2026 5:04:12 P. M. com.example.Methods log
+INFORMACIÓN: The object was found
+abr 21, 2026 5:04:20 P. M. com.example.Methods log
+INFORMACIÓN: The object was found using the name
+abr 21, 2026 5:04:23 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 17-3-58\Screentshot 17-4-22.jpg
+abr 21, 2026 5:04:23 P. M. com.example.Methods log
+INFORMACIÓN: The object was found using the name
+abr 21, 2026 5:04:24 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 17-3-58\Screentshot 17-4-23.jpg
+abr 21, 2026 5:04:25 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 17-3-58\Screentshot 17-4-25.jpg
+abr 21, 2026 5:04:28 P. M. com.example.Methods log
+INFORMACIÓN: It was successfully created using Java code.
+abr 21, 2026 5:04:28 P. M. com.example.Methods log
+INFORMACIÓN: The file has been successfully created and written.
+abr 21, 2026 5:04:28 P. M. com.example.Methods log
+INFORMACIÓN: D:\Demo\Evidences\Evidence 2026-04-21 17-3-58\Result.txt
+abr 21, 2026 5:04:28 P. M. com.example.Methods log
+INFORMACIÓN: Test case successfully completed with a duration of: 30018 ms
+abr 21, 2026 5:04:28 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 5:07:30 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 17-7-30
+abr 21, 2026 5:07:30 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 5:07:30 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 17:7:30
+abr 21, 2026 5:07:41 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 17-7-30\Screentshot 17-7-40.jpg
+abr 21, 2026 5:07:44 P. M. com.example.Methods log
+INFORMACIÓN: The object was found
+abr 21, 2026 5:07:53 P. M. com.example.Methods log
+INFORMACIÓN: The object was found using the name
+abr 21, 2026 5:07:55 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 17-7-30\Screentshot 17-7-54.jpg
+abr 21, 2026 5:07:55 P. M. com.example.Methods log
+INFORMACIÓN: The object was found using the name
+abr 21, 2026 5:07:56 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 17-7-30\Screentshot 17-7-55.jpg
+abr 21, 2026 5:07:57 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 17-7-30\Screentshot 17-7-57.jpg
+abr 21, 2026 5:08:00 P. M. com.example.Methods log
+INFORMACIÓN: It was successfully created using Java code.
+abr 21, 2026 5:08:00 P. M. com.example.Methods log
+INFORMACIÓN: The file has been successfully created and written.
+abr 21, 2026 5:08:00 P. M. com.example.Methods log
+INFORMACIÓN: D:\Demo\Evidences\Evidence 2026-04-21 17-7-30\Result.txt
+abr 21, 2026 5:08:00 P. M. com.example.Methods log
+INFORMACIÓN: Test case successfully completed with a duration of: 30174 ms
+abr 21, 2026 5:08:00 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 5:11:39 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 17-11-39
+abr 21, 2026 5:11:39 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 5:11:39 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 17:11:39
+abr 21, 2026 5:11:50 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 17-11-39\Screentshot 17-11-49.jpg
+abr 21, 2026 5:11:53 P. M. com.example.Methods log
+INFORMACIÓN: The object was found
+abr 21, 2026 5:12:01 P. M. com.example.Methods log
+INFORMACIÓN: The object was found using the name
+abr 21, 2026 5:12:04 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 17-11-39\Screentshot 17-12-3.jpg
+abr 21, 2026 5:12:04 P. M. com.example.Methods log
+INFORMACIÓN: The object was found using the name
+abr 21, 2026 5:12:05 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 17-11-39\Screentshot 17-12-4.jpg
+abr 21, 2026 5:12:06 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 17-11-39\Screentshot 17-12-6.jpg
+abr 21, 2026 5:12:09 P. M. com.example.Methods log
+INFORMACIÓN: It was successfully created using Java code.
+abr 21, 2026 5:12:09 P. M. com.example.Methods log
+INFORMACIÓN: The file has been successfully created and written.
+abr 21, 2026 5:12:09 P. M. com.example.Methods log
+INFORMACIÓN: D:\Demo\Evidences\Evidence 2026-04-21 17-11-39\Result.txt
+abr 21, 2026 5:12:09 P. M. com.example.Methods log
+INFORMACIÓN: Test case successfully completed with a duration of: 30188 ms
+abr 21, 2026 5:12:09 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
+abr 21, 2026 5:26:37 P. M. com.example.Methods log
+INFORMACIÓN: Successfully created directory: D:\Demo\Evidences\Evidence 2026-04-21 17-26-37
+abr 21, 2026 5:26:37 P. M. com.example.Methods log
+INFORMACIÓN: **************************LOGIN FLOW****************************************************************************************************************
+abr 21, 2026 5:26:37 P. M. com.example.Methods log
+INFORMACIÓN: The test case started at: 17:26:37
+abr 21, 2026 5:26:49 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 17-26-37\Screentshot 17-26-48.jpg
+abr 21, 2026 5:26:52 P. M. com.example.Methods log
+INFORMACIÓN: The object was found
+abr 21, 2026 5:27:00 P. M. com.example.Methods log
+INFORMACIÓN: The object was found using the name
+abr 21, 2026 5:27:02 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 17-26-37\Screentshot 17-27-2.jpg
+abr 21, 2026 5:27:02 P. M. com.example.Methods log
+INFORMACIÓN: The object was found using the name
+abr 21, 2026 5:27:03 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 17-26-37\Screentshot 17-27-2.jpg
+abr 21, 2026 5:27:04 P. M. com.example.Methods log
+INFORMACIÓN: Screenshot saved in: D:\Demo\Evidences\Evidence 2026-04-21 17-26-37\Screentshot 17-27-4.jpg
+abr 21, 2026 5:27:07 P. M. com.example.Methods log
+INFORMACIÓN: It was successfully created using Java code.
+abr 21, 2026 5:27:07 P. M. com.example.Methods log
+INFORMACIÓN: The file has been successfully created and written.
+abr 21, 2026 5:27:07 P. M. com.example.Methods log
+INFORMACIÓN: D:\Demo\Evidences\Evidence 2026-04-21 17-26-37\Result.txt
+abr 21, 2026 5:27:07 P. M. com.example.Methods log
+INFORMACIÓN: Test case successfully completed with a duration of: 30540 ms
+abr 21, 2026 5:27:07 P. M. com.example.Methods log
+INFORMACIÓN: *****************************RESULT LOGIN FLOW********************************************************************************************************
